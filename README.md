@@ -16,3 +16,5 @@ cat /output/entry.txt
 ```
 
 Running `main.py` writes the single review line to `/output/entry.txt`.
+
+The joke turns save-scumming into a marital grievance: the player treats the wedding like a boss fight to perfect, while the character remembers every reload.
